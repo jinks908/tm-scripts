@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Notion Theme
 // @namespace    SkyColtNinja/userscripts
-// @version      1.6.6
+// @version      1.6.7
 // @updateURL    https://raw.githubusercontent.com/jinks908/tm-scripts/main/Notion_Dark_Theme.user.js
 // @downloadURL  https://raw.githubusercontent.com/jinks908/tm-scripts/main/Notion_Dark_Theme.user.js
 // @description  A nicer dark theme for Notion
@@ -623,10 +623,14 @@
             display: none !important;
         }
 
-        /* Set embedded file block styles */
+        /* Set embedded block styles */
         .notion-file-block div div {
             color: #36c2c2 !important;
             font-weight: bold !important;
+        }
+        /* Embedded webpages (iframes) */
+        .notion-selectable .notion-embed-block {
+            filter: invert(1) hue-rotate(180deg) !important;
         }
 
         /* Set cursor color */
