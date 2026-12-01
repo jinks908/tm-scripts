@@ -1,0 +1,18 @@
+#vector-page-titlebar-toc-label {
+    background-color: var(--tablemainlight) !important;
+}
+.vector-header-container .mw-header, .vector-header-container .vector-sticky-header {
+    color: var(--white) !important;
+    background-color: var(--tablemainlight) !important;
+}
+.cdx-button:enabled .cdx-button__icon, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon {
+    background-color: var(--white) !important;
+}
+.cdx-button:enabled .cdx-button__icon:hover, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon:hover {
+    background-color: var(--linkgreenhover) !important;
+}
+.cdx-button:enabled.cdx-button--weight-quiet:hover, .cdx-button.cdx-button--fake-button--enabled.cdx-button--weight-quiet:hover {
+    filter: invert(1) !important;
+    color: var(--black) !important;
+    background-color: var(--tablemainlight) !important;
+}
