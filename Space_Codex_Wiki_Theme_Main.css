@@ -101,6 +101,10 @@
         border: none;
         box-shadow: none;
     }
+    html, body {
+        /* Fallback in case another element pokes past the edge (clip not hidden so sticky scroll doesn't break) */
+        overflow-x: clip;
+    }
     body {
         background: var(--backgroundmain) !important;
         font-family: var(--trebuchet), sans-serif;
@@ -108,7 +112,8 @@
     .mw-body {
         background: var(--backgroundmain);
         color: var(--white);
-        grid-template: min-content min-content min-content min-content / 100% min-content !important;
+        /* Right column takes whatever space is left instead of a full 100% */
+        grid-template: min-content min-content min-content min-content / minmax(0, 1fr) min-content !important;
         grid-template-areas:
             'titlebar-cx columnEnd'
             'titlebar columnEnd'
@@ -620,7 +625,6 @@
         background: var(--tablemainalt);
         width: 200px;
         left: unset;
-        right: -224px;
         top: -33px;
     }
     .vector-column-end {
@@ -1119,7 +1123,7 @@
         margin: 0;
     }
     table .sidebar-pretitle[style*="background"],
-    table .sidebar-pretitle[style*="background-color"]
+    table .sidebar-pretitle[style*="background-color"],
     table .sidebar-title-with-pretitle[style*="background"],
     table .sidebar-title-with-pretitle[style*="background-color"] {
         background: var(--tablehead) !important;
