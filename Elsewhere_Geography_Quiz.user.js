@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Elsewhere Geography Quiz
 // @namespace    SkyColtNinja/userscripts
-// @version      1.1.1
+// @version      1.1.2
 // @updateURL    https://raw.githubusercontent.com/jinks908/tm-scripts/main/Elsewhere_Geography_Quiz.user.js
 // @downloadURL  https://raw.githubusercontent.com/jinks908/tm-scripts/main/Elsewhere_Geography_Quiz.user.js
 // @description  Custom keybindings for the Elsewhere Geography Quiz
@@ -15,11 +15,8 @@
     'use strict';
 
     /**
-    * The app renders react-map-gl's <Map ref={c} .../>. That ref is never exposed
-    * globally, but React 18 stores the fiber on the container DOM node. The
-    * .mapboxgl-map div is react-map-gl's own container <div>; walking up its
-    * fiber reaches the forwardRef <Map> fiber, whose `.ref.current` is the
-    * MapRef. MapRef.getMap() returns the raw mapboxgl.Map instance.
+    * The app renders react-map-gl's <Map ref={c} .../>.
+    * MapRef.getMap() returns the raw mapboxgl.Map instance.
     */
     function getMap() {
         const el = document.querySelector('.mapboxgl-map');
@@ -41,7 +38,8 @@
     // Pixels per keypress
     const PAN = 150;
 
-    // Keyed by e.code (physical key), because on macOS "Option + =" gives e.key "≠".
+    // Keyed by e.code (physical key) since we are in the input field which
+    // on macOS would otherwise have 'Opt+=' actually type '≠'
     const bindings = {
         'Equal':        m => m.zoomIn(),
         'Minus':        m => m.zoomOut(),
@@ -49,6 +47,54 @@
         'ArrowDown':    m => m.panBy([0, PAN]),
         'ArrowLeft':    m => m.panBy([-PAN, 0]),
         'ArrowRight':   m => m.panBy([PAN, 0]),
+    };
+
+    function showMode() {
+        // Remove existing float
+        const existing = document.getElementById('mode-float');
+        if (existing) existing.remove();
+
+        // Create new indicator
+        const float = document.createElement('div');
+        float.id = 'mode-float';
+
+        // Set mode color
+        let bgColor;
+        if (randomMode) {
+            float.textContent = 'Random Mode: Enabled'
+            bgColor = '#89ff7c';
+        } else {
+            float.textContent = 'Random Mode: Disabled';
+            bgColor = '#ff668c';
+        }
+
+        // Style the float
+        float.style.cssText = `
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: ${bgColor};
+            color: #000000;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-family: "Poppins", sans-serif !important;
+            font-weight: 600;
+            font-size: 16px;
+            z-index: 10000;
+            transition: opacity 0.3s;
+        `;
+
+        document.body.appendChild(float);
+
+        // Auto-hide float after 2 seconds
+        setTimeout(() => {
+            if (float) float.style.opacity = '0';
+            setTimeout(() => {
+                if (float && float.parentNode) {
+                    float.parentNode.removeChild(float);
+                }
+            }, 300);
+        }, 2000);
     };
 
     // Enable random mode by default
@@ -85,6 +131,7 @@
         // Toggle random country mode
         if (e.ctrlKey && e.shiftKey && e.code === 'KeyG') {
             randomMode = !randomMode;
+            showMode();
         }
 
         // Since `Enter` already submits answer by default, we can just tack on our function
