@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Elsewhere Geography Quiz
 // @namespace    SkyColtNinja/userscripts
-// @version      1.1.0
+// @version      1.1.1
 // @updateURL    https://raw.githubusercontent.com/jinks908/tm-scripts/main/Elsewhere_Geography_Quiz.user.js
 // @downloadURL  https://raw.githubusercontent.com/jinks908/tm-scripts/main/Elsewhere_Geography_Quiz.user.js
 // @description  Custom keybindings for the Elsewhere Geography Quiz
@@ -51,6 +51,9 @@
         'ArrowRight':   m => m.panBy([PAN, 0]),
     };
 
+    // Enable random mode by default
+    let randomMode = true;
+
     // Jump to random country
     function randomCountry() {
         const randomButton = document.querySelector('main .app-card button[title="Jump to a random unguessed country"]');
@@ -79,9 +82,15 @@
     }, true);
 
     document.addEventListener('keydown', function(e) {
+        // Toggle random country mode
+        if (e.ctrlKey && e.shiftKey && e.code === 'KeyG') {
+            randomMode = !randomMode;
+        }
+
         // Since `Enter` already submits answer by default, we can just tack on our function
         // i.e., we don't want `preventDefault()`
         if (e.code === 'Enter') {
+            if (!randomMode) return;
             randomCountry();
         }
     });
