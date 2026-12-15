@@ -1,0 +1,111 @@
+/* Custom Etymonline Styles */
+/* Version: 1.0.0 */
+.light,
+:root,
+[data-theme=light] {
+    --csstools-color-scheme--light:initial;
+    color-scheme:light;
+    --heroui-background:209 77% 8%;                                 /* #051626 */
+    --heroui-foreground:285 2.06% 38.04%;                           /* #625f63 */
+    --heroui-divider:0 0% 92.16%;                                   /* #ebebeb */
+    --heroui-focus:46.95999999999998 48.94% 90.78%;                 /* #f3eedc */
+    --heroui-overlay:209 62% 14%;                                   /* #0e243a */
+    --heroui-content1:0 0% 100%;                                    /* #ffffff */
+    --heroui-content1-foreground:201.81999999999994 24.44% 8.82%;   /* #11181c */
+    --heroui-content2:240 4.76% 95.88%;                             /* #f4f4f5 */
+    --heroui-content2-foreground:240 3.7% 15.88%;                   /* #27272a */
+    --heroui-content3:240 5.88% 90%;                                /* #e4e4e7 */
+    --heroui-content3-foreground:240 5.26% 26.08%;                  /* #3f3f46 */
+    --heroui-content4:240 4.88% 83.92%;                             /* #d4d4d8 */
+    --heroui-content4-foreground:240 5.2% 33.92%;                   /* #52525b */
+    --heroui-default:285 2.06% 38.04%;                              /* #625f63 */
+    --heroui-primary:346.9 100% 27.84%;                             /* #8e001f */
+    --heroui-secondary:46.14999999999998 32.5% 84.31%;              /* #e4deca */
+    --heroui-success:168.39999999999998 46.67% 50%;                 /* #44bba4 */
+    --heroui-warning:27.25 88.84% 54.31%;                           /* #f28123 */
+    --heroui-danger:8.759999999999991 100% 65.1%;                   /* #ff674d */
+    --heroui-transparent:0 0% 0%;                                   /* #000000 */
+    --heroui-transparent-opacity:0.00;
+    --heroui-spanish-gray:0 0% 60.78%;                              /* #9b9b9b */
+    --heroui-battleship-gray:0 0% 52.16%;                           /* #858585 */
+    --heroui-slate-gray:208.97000000000003 11.55% 50.78%;           /* #738290 */
+    --heroui-davis-gray:0 0% 33.33%;                                /* #555555 */
+    --heroui-white:0 0% 100%;                                       /* #ffffff */
+    --heroui-black:0 0% 13.33%;                                     /* #222222 */
+    --heroui-link:212.25 50.63% 30.98%;                             /* #274c77 */
+    --heroui-muted:0 0% 94.51%;                                     /* #f1f1f1 */
+    --heroui-muted-foreground:0 0% 45.1%;                           /* #737373 */
+    --heroui-accent:51.43000000000001 28% 95.1%;                    /* #f6f5ef */
+    --heroui-accent-foreground:0 0% 13.33%;                         /* #222222 */
+    --heroui-destructive:8.759999999999991 100% 65.1%;              /* #ff674d */
+    --heroui-destructive-foreground:0 0% 100%;                      /* #ffffff */
+    --heroui-card:0 0% 100%;                                        /* #ffffff */
+    --heroui-card-foreground:285 2.06% 38.04%;                      /* #625f63 */
+    --heroui-popover:0 0% 100%;                                     /* #ffffff */
+    --heroui-popover-foreground:285 2.06% 38.04%;                   /* #625f63 */
+    --heroui-border:0 0% 92.16%;                                    /* #ebebeb */
+    --heroui-input:0 0% 92.16%;                                     /* #ebebeb */
+    --heroui-ring:346.9 100% 27.84%;                                /* #8e001f */
+    --heroui-divider-weight:1px;
+    --heroui-disabled-opacity:.5;
+    --heroui-font-size-tiny:0.75rem;
+    --heroui-font-size-small:0.875rem;
+    --heroui-font-size-medium:1rem;
+    --heroui-font-size-large:1.125rem;
+    --heroui-line-height-tiny:1rem;
+    --heroui-line-height-small:1.25rem;
+    --heroui-line-height-medium:1.5rem;
+    --heroui-line-height-large:1.75rem;
+    --heroui-radius-small:2px;
+    --heroui-radius-medium:4px;
+    --heroui-radius-large:14px;
+    --heroui-border-width-small:1px;
+    --heroui-border-width-medium:2px;
+    --heroui-border-width-large:3px;
+    --heroui-box-shadow-small:0px 0px 5px 0px #00000005,0px 2px 10px 0px #0000000f,0px 0px 1px 0px #0000004d;
+    --heroui-box-shadow-medium:0px 0px 15px 0px #00000008,0px 2px 30px 0px #00000014,0px 0px 1px 0px #0000004d;
+    --heroui-box-shadow-large:0px 0px 30px 0px #0000000a,0px 30px 60px 0px #0000001f,0px 0px 1px 0px #0000004d;
+    --heroui-hover-opacity:.8
+}
+
+.prose {
+    --tw-prose-body:#374151;
+    --tw-prose-headings:#111827;
+    --tw-prose-lead:#4b5563;
+    --tw-prose-links:#111827;
+    --tw-prose-bold:#625f63;
+    --tw-prose-counters:#6b7280;
+    --tw-prose-bullets:#d1d5db;
+    --tw-prose-hr:#e5e7eb;
+    --tw-prose-quotes:#111827;
+    --tw-prose-quote-borders:#e5e7eb;
+    --tw-prose-captions:#6b7280;
+    --tw-prose-kbd:#111827;
+    --tw-prose-kbd-shadows:17 24 39;
+    --tw-prose-code:#111827;
+    --tw-prose-pre-code:#e5e7eb;
+    --tw-prose-pre-bg:#1f2937;
+    --tw-prose-th-borders:#d1d5db;
+    --tw-prose-td-borders:#e5e7eb;
+    --tw-prose-invert-body:#d1d5db;
+    --tw-prose-invert-headings:#fff;
+    --tw-prose-invert-lead:#9ca3af;
+    --tw-prose-invert-links:#fff;
+    --tw-prose-invert-bold:#fff;
+    --tw-prose-invert-counters:#9ca3af;
+    --tw-prose-invert-bullets:#4b5563;
+    --tw-prose-invert-hr:#374151;
+    --tw-prose-invert-quotes:#f3f4f6;
+    --tw-prose-invert-quote-borders:#374151;
+    --tw-prose-invert-captions:#9ca3af;
+    --tw-prose-invert-kbd:#fff;
+    --tw-prose-invert-kbd-shadows:255 255 255;
+    --tw-prose-invert-code:#fff;
+    --tw-prose-invert-pre-code:#d1d5db;
+    --tw-prose-invert-pre-bg:#00000080;
+    --tw-prose-invert-th-borders:#4b5563;
+    --tw-prose-invert-td-borders:#374151;
+    font-size:1rem;
+    line-height:1.75
+}
+
