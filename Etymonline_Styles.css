@@ -1,40 +1,40 @@
 /* Custom Etymonline Styles */
-/* Version: 1.0.0 */
+/* Version: 1.0.3 */
 .light,
 :root,
 [data-theme=light] {
     --csstools-color-scheme--light:initial;
     color-scheme:light;
     --heroui-background:209 77% 8%;                                 /* #051626 */
-    --heroui-foreground:285 2.06% 38.04%;                           /* #625f63 */
+    --heroui-foreground:0 0% 100%;                                  /* #ffffff */
     --heroui-divider:0 0% 92.16%;                                   /* #ebebeb */
     --heroui-focus:46.95999999999998 48.94% 90.78%;                 /* #f3eedc */
     --heroui-overlay:209 62% 14%;                                   /* #0e243a */
-    --heroui-content1:0 0% 100%;                                    /* #ffffff */
+    --heroui-content1:229 73% 86%;                                  /* #c0caf5 */
     --heroui-content1-foreground:201.81999999999994 24.44% 8.82%;   /* #11181c */
     --heroui-content2:240 4.76% 95.88%;                             /* #f4f4f5 */
-    --heroui-content2-foreground:240 3.7% 15.88%;                   /* #27272a */
+    --heroui-content2-foreground:216 69% 18%;                       /* #0e284e */
     --heroui-content3:240 5.88% 90%;                                /* #e4e4e7 */
-    --heroui-content3-foreground:240 5.26% 26.08%;                  /* #3f3f46 */
+    --heroui-content3-foreground:212 100% 65%;                      /* #4da0ff */
     --heroui-content4:240 4.88% 83.92%;                             /* #d4d4d8 */
-    --heroui-content4-foreground:240 5.2% 33.92%;                   /* #52525b */
-    --heroui-default:285 2.06% 38.04%;                              /* #625f63 */
-    --heroui-primary:346.9 100% 27.84%;                             /* #8e001f */
-    --heroui-secondary:46.14999999999998 32.5% 84.31%;              /* #e4deca */
+    --heroui-content4-foreground:212 100% 65%;                      /* #4da0ff */
+    --heroui-default:172 75% 53%;                                   /* #2fe1c8 */
+    --heroui-primary:172 75% 53%;                                   /* #2fe1c8 */
+    --heroui-secondary:209 62% 14%;                                 /* #0e243a */
     --heroui-success:168.39999999999998 46.67% 50%;                 /* #44bba4 */
-    --heroui-warning:27.25 88.84% 54.31%;                           /* #f28123 */
+    --heroui-warning:200 67% 20%;                                   /* #113e55 */
     --heroui-danger:8.759999999999991 100% 65.1%;                   /* #ff674d */
     --heroui-transparent:0 0% 0%;                                   /* #000000 */
     --heroui-transparent-opacity:0.00;
-    --heroui-spanish-gray:0 0% 60.78%;                              /* #9b9b9b */
-    --heroui-battleship-gray:0 0% 52.16%;                           /* #858585 */
-    --heroui-slate-gray:208.97000000000003 11.55% 50.78%;           /* #738290 */
-    --heroui-davis-gray:0 0% 33.33%;                                /* #555555 */
+    --heroui-spanish-gray:212 100% 65%;                             /* #4da0ff */
+    --heroui-battleship-gray:220 50% 75%;                           /* #9fb4df */
+    --heroui-slate-gray:212 100% 65%;                               /* #4da0ff */
+    --heroui-davis-gray:212 100% 65%;                               /* #4da0ff */
     --heroui-white:0 0% 100%;                                       /* #ffffff */
-    --heroui-black:0 0% 13.33%;                                     /* #222222 */
-    --heroui-link:212.25 50.63% 30.98%;                             /* #274c77 */
+    --heroui-black:240 37% 50%;                                     /* #5151af */
+    --heroui-link:172 75% 53%;                                      /* #2fe1c8 */
     --heroui-muted:0 0% 94.51%;                                     /* #f1f1f1 */
-    --heroui-muted-foreground:0 0% 45.1%;                           /* #737373 */
+    --heroui-muted-foreground:172 75% 53%;                          /* #2fe1c8 */
     --heroui-accent:51.43000000000001 28% 95.1%;                    /* #f6f5ef */
     --heroui-accent-foreground:0 0% 13.33%;                         /* #222222 */
     --heroui-destructive:8.759999999999991 100% 65.1%;              /* #ff674d */
@@ -45,7 +45,7 @@
     --heroui-popover-foreground:285 2.06% 38.04%;                   /* #625f63 */
     --heroui-border:0 0% 92.16%;                                    /* #ebebeb */
     --heroui-input:0 0% 92.16%;                                     /* #ebebeb */
-    --heroui-ring:346.9 100% 27.84%;                                /* #8e001f */
+    --heroui-ring:345 100% 70%;                                     /* #ff668c */
     --heroui-divider-weight:1px;
     --heroui-disabled-opacity:.5;
     --heroui-font-size-tiny:0.75rem;
@@ -65,15 +65,82 @@
     --heroui-box-shadow-small:0px 0px 5px 0px #00000005,0px 2px 10px 0px #0000000f,0px 0px 1px 0px #0000004d;
     --heroui-box-shadow-medium:0px 0px 15px 0px #00000008,0px 2px 30px 0px #00000014,0px 0px 1px 0px #0000004d;
     --heroui-box-shadow-large:0px 0px 30px 0px #0000000a,0px 30px 60px 0px #0000001f,0px 0px 1px 0px #0000004d;
-    --heroui-hover-opacity:.8
+    --heroui-hover-opacity:.8;
 }
 
+[style*="color:#8e001f"],
+[style*="color: #8e001f"] {
+    color:hsl(var(--heroui-ring)) !important;
+}
+
+.prose-lg :where(blockquote):not(:where([class~="not-prose"], [class~="not-prose"] *)),
+.lg\:prose-lg :where(blockquote):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+    border-left-color:hsl(var(--heroui-ring)) !important;
+}
+
+.lg\:prose-lg :where(a):not(:where([class~=not-prose],
+[class~=not-prose] *)) {
+    color:hsl(var(--heroui-ring)) !important;
+}
+
+.\[\&_em\]\:bg-warning\/30 em {
+  background-color:hsl(var(--heroui-warning)) !important;
+}
+
+header.bg-primary {
+    --tw-bg-opacity:1;
+    background-color:hsl(var(--heroui-content2-foreground)/0.7) !important;
+}
+.bg-primary {
+    --tw-bg-opacity:1;
+    background-color:hsl(var(--heroui-secondary));
+}
+.bg-white {
+    --tw-bg-opacity:1;
+    background-color:var(--heroui-overlay);
+    /* background-color:hsl(var(--heroui-white)/var(--heroui-white-opacity,var(--tw-bg-opacity))); */
+}
+.bg-opacity-10 {
+    --tw-bg-opacity:1;
+}
+.bg-opacity-100 {
+    --tw-bg-opacity:1;
+}
+.bg-opacity-20 {
+    --tw-bg-opacity:1;
+}
+.bg-opacity-5 {
+    --tw-bg-opacity:1;
+}
+.bg-opacity-50 {
+    --tw-bg-opacity:1;
+}
+.bg-opacity-70 {
+    --tw-bg-opacity:1;
+}
+.bg-opacity-80 {
+    --tw-bg-opacity:0.4;
+}
+
+main section p {
+    color:hsl(var(--heroui-content1)) !important;
+}
+
+h2.text-foreground {
+    color:hsl(var(--heroui-primary)) !important;
+}
+
+h2 span.pl-2 {
+    color:hsl(var(--heroui-content3-foreground)) !important;
+}
+
+/* Prose text */
 .prose {
-    --tw-prose-body:#374151;
+    --tw-prose-body:#c0caf5;
     --tw-prose-headings:#111827;
     --tw-prose-lead:#4b5563;
     --tw-prose-links:#111827;
-    --tw-prose-bold:#625f63;
+    --tw-prose-bold:#5aa8ff;
     --tw-prose-counters:#6b7280;
     --tw-prose-bullets:#d1d5db;
     --tw-prose-hr:#e5e7eb;
@@ -109,3 +176,10 @@
     line-height:1.75
 }
 
+/* Logos */
+img.object-contain {
+    filter:invert(1) !important;
+}
+footer img.w-full {
+    filter:invert(1) !important;
+}
