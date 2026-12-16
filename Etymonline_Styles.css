@@ -1,5 +1,10 @@
 /* Custom Etymonline Styles */
-/* Version: 1.0.4 */
+/* Version: 1.0.5 */
+
+/* Cormorant Garamond font */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+/* Variables */
 .light,
 :root,
 [data-theme=light] {
@@ -69,7 +74,7 @@
 }
 
 [style*="font-family:ui-serif,Georgia,Cambria,Times New Roman,Times,serif"] {
-    font-family: 'Cormorant Garamond', serif !important;
+    font-family: "Cormorant Garamond", serif !important;
 }
 
 [style*="color:#8e001f"],
