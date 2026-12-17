@@ -4,6 +4,7 @@
 @version        1.0.0
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
+@updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
 @preprocessor   uso
 ==/UserStyle== */
 
@@ -28,38 +29,39 @@
     domain("tr.wikipedia.org"),
     domain("ja.wikipedia.org") {
     :root {
-        --backgroundmain: rgb(20, 20, 23);
-        --headerlight: rgb(20, 25, 35);
-        --tablemain: rgb(18, 28, 38);
-        --tablemain: rgb(18, 28, 37);
-        --tablemainlight: rgb(41, 46, 61);
-        --tablemainlight2: rgb(31, 37, 49);
-        --tablemainalt: rgb(28,30,37);
-        --tablehead: rgb(51, 61, 51);
+        --backgroundmain: #0c1621;
+        --headerlight: #112038;
+        --tablemain: #112038;
+        --tablemainlight: #3b4261;
+        --tablemainlight2: #5d82be;
+        --tablemainalt: #112038;
+        --tablehead: #4da0ff;
         --tablehead: var(--tableheadmenu);
-        --tableheadlight: rgb(61, 71, 61);
-        --tableheadmenu: rgb(39, 47, 39);
-        --titleblue: rgb(29, 47, 97);
-        --borderblue: rgb(150, 194, 225);
+        --tableheadlight: #5aa8ff;
+        --tableheadmenu: #172741;
+        --titleblue: #00fbee;
+        --borderblue: #586e98;
         --white: white;
-        --textwhite: rgb(220, 220, 226);
-        --textgrey: rgb(163, 163, 168);
-        --editgrey: rgb(84, 89, 93);
-        --textdarkgreyhover: rgb(109, 116, 121);
-        --linkblue: rgba(120, 175, 255, 0.9);
-        --linkbluehover: rgb(148, 198, 255);
-        --linkgreen: rgb(60, 171, 125);
-        --linkgreenhover: rgb(91, 205, 166);
-        --linkred: rgb(237, 44, 53);
-        --linkred2: rgb(180, 35, 30);
-        --linkred2hover: rgb(190, 45, 40);
-        --linkvisited: rgb(98, 137, 193);
-        --placeholder: rgb(70, 70, 75);
+        --textwhite: #c0caf5;
+        --textgrey: #7c8dd0;
+        --editgrey: #7c8dd0;
+        --textdarkgreyhover: #7c8dd0;
+        --linkblue: #5aa8ff;
+        --linkbluehover: #66d4ff;
+        --limegreen: #89ff7c;
+        --linkgreen: #2fe1c8;
+        --linkgreenhover: #65ff57;
+        --linkred: #ff668c;
+        --linkred2: #ff5e67;
+        --linkred2hover: #ff4649;
+        --toc-active: #4685ff;
+        --linkvisited: #7676ff;
+        --placeholder: #7aa2f7;
         --ts100: 0 0 1px;
         --ts120: 0 0 1.2px;
         --ts150: 0 0 1.5px;
         --trebuchet: Trebuchet MS, sans-serif;
-        --lineblue: rgb(220,220,226);
+        --lineblue: #c0caf5;
         --radius5: 7px;
     }
     * {
@@ -98,7 +100,7 @@
     .mw-heading, h1, h2, h3, h4, h5, h6,
     .mw-heading ud {
         font-weight: bold;
-        color: var(--white);
+        color: var(--linkgreen);
     }
     h2, h3 {
         clear: left;
@@ -138,7 +140,7 @@
     small,
     caption,
     .hatnote {
-        color: var(--linkgreen);
+        color: var(--placeholder);
         text-shadow: var(--ts100);
     }
     h1 i,
@@ -164,7 +166,7 @@
     }
     .vector-header-container .mw-header, .vector-header-container .vector-sticky-header {
         color: var(--white) !important;
-        background-color: var(--tablemainlight) !important;
+        background-color: var(--tablemain) !important;
     }
     .vector-header-start {
         padding-left: 15px;
@@ -469,11 +471,12 @@
     }
     .vector-pinnable-element .mw-list-item a, .vector-dropdown-content .mw-list-item a,
     .vector-pinnable-element .mw-list-item a:not(.mw-selflink):visited, .vector-dropdown-content .mw-list-item a:not(.mw-selflink):visited {
-        color: var(--textwhite);
+        color: var(--linkblue);
         text-shadow: none;
     }
     .vector-pinnable-element .mw-list-item a:hover {
         text-shadow: var(--ts120);
+        color: var(--linkbluehover);
     }
     #p-interaction .vector-menu-heading,
     .vector-pinnable-element .vector-menu-heading {
@@ -550,7 +553,7 @@
         font-family: var(--trebuchet);
     }
     .vector-toc .vector-toc-link:hover {
-        color: var(--linkgreenhover);
+        color: var(--toc-active);
     }
     .vector-toc #toc-mw-content-text > .vector-toc-link .vector-toc-text {
         padding-right: 12px;
@@ -755,7 +758,7 @@
     .vector-menu-tabs .mw-list-item.selected a, .vector-menu-tabs .mw-list-item.selected a,
     .vector-menu-tabs .mw-list-item.selected a, .vector-menu-tabs .mw-list-item.selected a:visited,
     .vector-menu-tabs .mw-list-item.selected a, .vector-menu-tabs .mw-list-item.selected a:hover {
-        color: var(--linkgreenhover) !important;
+        color: var(--toc-active) !important;
         border-bottom: 1px solid !important;
     }
     #vector-page-tools-dropdown-label {
