@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.0.6 */
+/* Version: 1.0.7 */
 
 /* Variables */
 .light,
@@ -50,6 +50,7 @@
     --heroui-ring:345 100% 70%;                                     /* #ff668c */
     --heroui-divider-weight:1px;
     --heroui-disabled-opacity:.5;
+    --heroui-font-family:Baskerville,serif;
     --heroui-font-size-tiny:0.75rem;
     --heroui-font-size-small:0.875rem;
     --heroui-font-size-medium:1rem;
@@ -68,6 +69,11 @@
     --heroui-box-shadow-medium:0px 0px 15px 0px #00000008,0px 2px 30px 0px #00000014,0px 0px 1px 0px #0000004d;
     --heroui-box-shadow-large:0px 0px 30px 0px #0000000a,0px 30px 60px 0px #0000001f,0px 0px 1px 0px #0000004d;
     --heroui-hover-opacity:.8;
+}
+
+[style*="font-family:ui-serif,Georgia,Cambria,Times New Roman,Times,serif"],
+[style*="font-family: ui-serif, Georgia, Cambria, Times New Roman,serif"] {
+    font-family:var(--heroui-font-family) !important;
 }
 
 [style*="color:#8e001f"],
