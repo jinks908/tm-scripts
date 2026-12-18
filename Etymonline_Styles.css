@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.0.7 */
+/* Version: 1.0.8 */
 
 /* Variables */
 .light,
@@ -74,6 +74,12 @@
 [style*="font-family:ui-serif,Georgia,Cambria,Times New Roman,Times,serif"],
 [style*="font-family: ui-serif, Georgia, Cambria, Times New Roman,serif"] {
     font-family:var(--heroui-font-family) !important;
+}
+
+@media (min-width:1080px) and (max-width:1399px) {
+    .laptop\:font-serif {
+        font-family:var(--heroui-font-family) !important;
+    }
 }
 
 [style*="color:#8e001f"],
