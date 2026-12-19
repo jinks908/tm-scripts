@@ -1,5 +1,8 @@
 /* Custom Etymonline Styles */
-/* Version: 1.0.8 */
+/* Version: 1.0.9 */
+
+/* Embed Cormorant Garamond */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
 
 /* Variables */
 .light,
@@ -50,7 +53,7 @@
     --heroui-ring:345 100% 70%;                                     /* #ff668c */
     --heroui-divider-weight:1px;
     --heroui-disabled-opacity:.5;
-    --heroui-font-family:Baskerville,serif;
+    --heroui-font-style: "Cormorant Garamond", serif !important;
     --heroui-font-size-tiny:0.75rem;
     --heroui-font-size-small:0.875rem;
     --heroui-font-size-medium:1rem;
@@ -73,12 +76,12 @@
 
 [style*="font-family:ui-serif,Georgia,Cambria,Times New Roman,Times,serif"],
 [style*="font-family: ui-serif, Georgia, Cambria, Times New Roman,serif"] {
-    font-family:var(--heroui-font-family) !important;
+    font-family:var(--heroui-font-style) !important;
 }
 
 @media (min-width:1080px) and (max-width:1399px) {
     .laptop\:font-serif {
-        font-family:var(--heroui-font-family) !important;
+        font-family:var(--heroui-font-style) !important;
     }
 }
 
