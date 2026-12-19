@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.3 */
+/* Version: 1.1.4 */
 
 /* Variables */
 .light,
@@ -22,7 +22,7 @@
     --heroui-content4-foreground:212 100% 65%;                      /* #4da0ff */
     --heroui-default:172 75% 53%;                                   /* #2fe1c8 */
     --heroui-primary:172 75% 53%;                                   /* #2fe1c8 */
-    --heroui-secondary:209 62% 14%;                                 /* #0e243a */
+    --heroui-secondary:214 41% 22%;                                 /* #21354f */
     --heroui-success:168.39999999999998 46.67% 50%;                 /* #44bba4 */
     --heroui-warning:200 67% 20%;                                   /* #113e55 */
     --heroui-danger:8.759999999999991 100% 65.1%;                   /* #ff674d */
