@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Etymonline Dark Mode
 // @namespace    SkyColtNinja/userscripts
-// @version      1.1.2
+// @version      1.1.3
 // @updateURL    https://raw.githubusercontent.com/jinks908/tm-scripts/main/Etymonline.user.js
 // @downloadURL  https://raw.githubusercontent.com/jinks908/tm-scripts/main/Etymonline.user.js
 // @resource     customCSS https://raw.githubusercontent.com/jinks908/tm-scripts/main/Etymonline_Styles.css?v=1.1.3
