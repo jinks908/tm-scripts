@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.4 */
+/* Version: 1.1.5 */
 
 /* Variables */
 .light,
@@ -167,6 +167,47 @@ header.bg-primary {
 }
 .bg-opacity-80 {
     --tw-bg-opacity:0.4;
+}
+
+.bg-primary\/10 {
+    background-color:hsl(var(--heroui-primary)/.1)
+}
+.bg-primary\/20 {
+    background-color:hsl(var(--heroui-primary)/.2)
+}
+.bg-primary\/5 {
+    background-color:hsl(var(--heroui-primary)/.05)
+}
+.bg-primary\/80 {
+    background-color:hsl(var(--heroui-primary)/.8)
+}
+.bg-primary\/\[\.03\] {
+    background-color:hsl(var(--heroui-primary)/.03)
+}
+.bg-secondary {
+    --tw-bg-opacity:1;
+    background-color:hsl(var(--heroui-secondary)/var(--heroui-secondary-opacity,var(--tw-bg-opacity)))
+}
+.bg-secondary\/10 {
+    background-color:hsl(var(--heroui-secondary)/.1)
+}
+.bg-secondary\/20 {
+    background-color:hsl(var(--heroui-secondary)/.2)
+}
+.bg-secondary\/30 {
+    background-color:hsl(var(--heroui-secondary)/0.2);
+}
+.bg-secondary\/30:hover {
+    background-color:hsl(var(--heroui-secondary)/0.35);
+}
+.bg-secondary\/40 {
+    background-color:hsl(var(--heroui-secondary)/.4)
+}
+.bg-secondary\/50 {
+    background-color:hsl(var(--heroui-secondary)/.5)
+}
+.bg-secondary\/80 {
+    background-color:hsl(var(--heroui-secondary)/.8)
 }
 
 main section p {
