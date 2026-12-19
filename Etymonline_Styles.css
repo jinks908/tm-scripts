@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.5 */
+/* Version: 1.1.6 */
 
 /* Variables */
 .light,
@@ -111,7 +111,7 @@ div.inline-flex[aria-label="search type"] {
 }
 
 .flex.flex-col.relative.overflow-hidden.h-auto.text-foreground.box-border.outline-none.data-\[focus-visible\=true\]\:z-10.data-\[focus-visible\=true\]\:outline-2.data-\[focus-visible\=true\]\:outline-focus.data-\[focus-visible\=true\]\:outline-offset-2.transition-transform-background.motion-reduce\:transition-none.border.border-secondary.hover\:shadow-sm.rounded-md.shadow-sm.transition-all.bg-secondary\/30.dark\:bg-overlay.hover\:bg-secondary\/10.dark\:text-white {
-    border: 1px solid var(--heroui-divider) !important;
+    /* border: 1px solid var(--heroui-divider) !important; */
 }
 
 .prose {
