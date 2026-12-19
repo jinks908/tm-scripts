@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.6 */
+/* Version: 1.1.7 */
 
 /* Variables */
 .light,
@@ -194,12 +194,15 @@ header.bg-primary {
 .bg-secondary\/20 {
     background-color:hsl(var(--heroui-secondary)/.2)
 }
+
+/* Main word panels */
 .bg-secondary\/30 {
     background-color:hsl(var(--heroui-secondary)/0.2);
 }
 .bg-secondary\/30:hover {
-    background-color:hsl(var(--heroui-secondary)/0.35);
+    background-color:hsl(var(--heroui-secondary)/0.4);
 }
+
 .bg-secondary\/40 {
     background-color:hsl(var(--heroui-secondary)/.4)
 }
