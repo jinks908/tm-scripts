@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.0 */
+/* Version: 1.1.1 */
 
 /* Variables */
 .light,
@@ -50,14 +50,14 @@
     --heroui-ring:345 100% 70%;                                     /* #ff668c */
     --heroui-divider-weight:1px;
     --heroui-disabled-opacity:.5;
-    --heroui-font-serif: "Cormorant Garamond", serif !important;
-    --heroui-font-sans:  "Poppins", sans-serif !important;
-    --heroui-font-size-tiny:0.75rem;
-    --heroui-font-size-small:0.875rem;
-    --heroui-font-size-medium:1rem;
-    --heroui-font-size-large:1.125rem;
+    --heroui-font-serif:"Cormorant Garamond", serif;
+    --heroui-font-sans:"Poppins", sans-serif;
+    --heroui-font-size-tiny:1rem;
+    --heroui-font-size-small:1rem;
+    --heroui-font-size-medium:1.1rem;
+    --heroui-font-size-large:1.25rem;
     --heroui-line-height-tiny:1rem;
-    --heroui-line-height-small:1.25rem;
+    --heroui-line-height-small:1.1rem;
     --heroui-line-height-medium:1.5rem;
     --heroui-line-height-large:1.75rem;
     --heroui-radius-small:2px;
@@ -94,7 +94,15 @@ div.inline-flex[aria-label="search type"],
 
 nav#navbarCollapse,
 div.inline-flex[aria-label="search type"] {
-    font-weight: 700 !important;
+    font-weight: 400 !important;
+}
+
+.text-xl {
+    font-size: var(--heroui-font-size-large) !important;
+}
+
+.text-\[1rem\], .text-base {
+    font-size: var(--heroui-font-size-medium) !important;
 }
 
 [style*="color:#8e001f"],
@@ -104,7 +112,8 @@ div.inline-flex[aria-label="search type"] {
 
 .prose {
     max-width: 88ch;
-    font-size: 1.3em;
+    font-family:var(--heroui-font-serif) !important;
+    font-size: var(--heroui-font-size-large) !important;
 }
 
 .prose-lg :where(blockquote):not(:where([class~="not-prose"], [class~="not-prose"] *)),
