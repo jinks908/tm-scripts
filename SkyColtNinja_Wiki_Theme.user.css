@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia | SkyColtNinja
 @namespace      SkyColtNinja/userscripts
-@version        1.0.0
+@version        1.0.1
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
 @updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
@@ -35,8 +35,7 @@
         --tablemainlight: #3b4261;
         --tablemainlight2: #5d82be;
         --tablemainalt: #112038;
-        --tablehead: #4da0ff;
-        --tablehead: var(--tableheadmenu);
+        --tablehead: #192d4c;
         --tableheadlight: #5aa8ff;
         --tableheadmenu: #172741;
         --titleblue: #00fbee;
@@ -46,17 +45,20 @@
         --textgrey: #7c8dd0;
         --editgrey: #7c8dd0;
         --textdarkgreyhover: #7c8dd0;
+        --linksky: #8e95ff;
         --linkblue: #5aa8ff;
         --linkbluehover: #66d4ff;
         --limegreen: #89ff7c;
         --linkgreen: #2fe1c8;
         --linkgreenhover: #65ff57;
+        --linkorange: #ff794d;
         --linkred: #ff668c;
         --linkred2: #ff5e67;
         --linkred2hover: #ff4649;
         --toc-active: #4685ff;
         --linkvisited: #7676ff;
         --placeholder: #7aa2f7;
+        --background-color-interactive-subtle--hover: #5aa8ff;
         --ts100: 0 0 1px;
         --ts120: 0 0 1.2px;
         --ts150: 0 0 1.5px;
@@ -385,10 +387,9 @@
     }
     #vector-user-links-dropdown-label {
         min-height: unset !important;
-        background: #e0dace;
+        color: var(--textwhite);
         border-radius: 5px;
         height: 26px;
-        filter: invert(1);
     }
     .vector-user-links .vector-dropdown .vector-dropdown-content {
         background: var(--tablemain);
@@ -512,6 +513,7 @@
         padding-bottom: 3px;
     }
     #vector-page-titlebar-toc-label {
+        color: var(--white);
         background-color: var(--tablemainlight) !important;
     }
     #vector-page-titlebar-toc .vector-dropdown-content {
@@ -613,7 +615,7 @@
         width: 200px;
     }
     .vector-icon.mw-ui-icon-wikimedia-listBullet {
-        filter: invert(1);
+        background-color: var(--textwhite);
     }
     #wll2021 > a {
         border: none;
@@ -638,8 +640,11 @@
     .vector-icon.mw-ui-icon-wikimedia-language-progressive {
         filter: saturate(0) brightness(210%);
     }
+    div.vector-menu-content ul.vector-menu-content-list li span.vector-icon {
+        background-color: var(--textwhite) !important;
+    }
     .cdx-button:enabled .cdx-button__icon, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon {
-        background-color: var(--white) !important;
+        background-color: var(--textwhite) !important;
     }
     .cdx-button:enabled .cdx-button__icon:hover, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon:hover {
         background-color: var(--linkgreenhover) !important;
@@ -1076,8 +1081,15 @@
     .wikitable > * > tr:last-child {
         border-bottom: none;
     }
+    tr[id^="mw"],
+    td[id^="mw"],
+    td[style*="bgcolor=white"],
+    tr[style*="background"] {
+        background: none !important;
+        background-color: inherit !important;
+    }
     th {
-        color: var(--white) !important;
+        color: var(--linksky) !important;
     }
     .wikitable > * > tr > th {
         background: var(--tablehead) !important;
@@ -1111,6 +1123,7 @@
     table[role="presentation"] .tright {
         margin: 0;
     }
+    table .sidebar-title[style*="background"],
     table .sidebar-pretitle[style*="background"],
     table .sidebar-pretitle[style*="background-color"],
     table .sidebar-title-with-pretitle[style*="background"],
