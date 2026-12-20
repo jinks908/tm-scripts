@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia | SkyColtNinja
 @namespace      SkyColtNinja/userscripts
-@version        1.0.1
+@version        1.0.2
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
 @updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
@@ -40,6 +40,7 @@
         --tableheadmenu: #172741;
         --titleblue: #00fbee;
         --borderblue: #586e98;
+        --tableborder: #23395a;
         --white: white;
         --textwhite: #c0caf5;
         --textgrey: #7c8dd0;
@@ -59,6 +60,7 @@
         --linkvisited: #7676ff;
         --placeholder: #7aa2f7;
         --background-color-interactive-subtle--hover: #5aa8ff;
+        --tablemainrgb: rgba(17, 32, 56, 0.8);
         --ts100: 0 0 1px;
         --ts120: 0 0 1.2px;
         --ts150: 0 0 1.5px;
@@ -122,14 +124,12 @@
     .mw-parser-output a.external,
     a.mw-selflink {
         color: var(--linkblue);
-        text-shadow: var(--ts100);
         cursor: pointer !important;
     }
     a:hover,
     .mw-parser-output a.extiw:hover,
     .mw-parser-output a.external:hover {
         color: var(--linkbluehover);
-        text-shadow: var(--ts100);
         text-decoration: none;
     }
     a.new {
@@ -143,13 +143,11 @@
     caption,
     .hatnote {
         color: var(--placeholder);
-        text-shadow: var(--ts100);
     }
     h1 i,
     h2 i,
     h3 i {
         color: var(--white);
-        text-shadow: none;
         font-style: normal;
     }
     input:focus + *,
@@ -297,11 +295,9 @@
     }
     .cdx-typeahead-search__search-footer:hover {
         color: var(--white);
-        text-shadow: 0 0 2px var(--white);
     }
     .cdx-typeahead-search__search-footer strong {
         color: var(--linkblue);
-        text-shadow: none;
     }
     .cdx-typeahead-search__search-footer:hover strong {
         text-decoration: underline;
@@ -379,7 +375,6 @@
         border-radius: var(--radius5);
     }
     #p-vector-user-menu-overflow .vector-menu-content-list li:hover span {
-        text-shadow: 0 0 3px var(--white);
     }
     #pt-createaccount-2 span,
     #pt-login-2 span {
@@ -390,6 +385,15 @@
         color: var(--textwhite);
         border-radius: 5px;
         height: 26px;
+    }
+    .vector-dropdown .vector-dropdown-checkbox:checked ~ .vector-dropdown-content {
+        opacity:1;
+        visibility:visible;
+        height:auto
+    }
+    #vector-user-links-dropdown .vector-dropdown-content {
+        background: var(--tablemainrgb);
+        backdrop-filter: blur(10px);
     }
     .vector-user-links .vector-dropdown .vector-dropdown-content {
         background: var(--tablemain);
@@ -411,10 +415,14 @@
     }
     .vector-dropdown .vector-dropdown-content {
         box-sizing: border-box;
-        background: var(--tablemain);
-        border: solid 1px var(--placeholder);
+        background: var(--tablemainrgb);
+        backdrop-filter: blur(10px);
+        border: solid 1px var(--tableborder);
         border-radius: var(--radius5);
         padding: 15px 23px 13px;
+    }
+    #vector-toc .vector-toc.vector-pinnable-element {
+        background: none;
     }
     .vector-dropdown .vector-dropdown-content::after {
         display: none;
@@ -434,10 +442,10 @@
         margin-bottom: 10px;
         display: flex;
         justify-content: space-between;
-        border-color: var(--lineblue);
+        border-color: var(--tableborder);
     }
     .vector-pinnable-header-label {
-        color: var(--white);
+        color: var(--linkgreen);
         font-weight: bold;
     }
     #vector-main-menu-dropdown > .vector-dropdown-content {
@@ -473,10 +481,8 @@
     .vector-pinnable-element .mw-list-item a, .vector-dropdown-content .mw-list-item a,
     .vector-pinnable-element .mw-list-item a:not(.mw-selflink):visited, .vector-dropdown-content .mw-list-item a:not(.mw-selflink):visited {
         color: var(--linkblue);
-        text-shadow: none;
     }
     .vector-pinnable-element .mw-list-item a:hover {
-        text-shadow: var(--ts120);
         color: var(--linkbluehover);
     }
     #p-interaction .vector-menu-heading,
@@ -550,8 +556,6 @@
     }
     .vector-toc .vector-toc-link {
         color: var(--linkblue);
-        color: var(--linkgreen);
-        text-shadow: none;
         font-family: var(--trebuchet);
     }
     .vector-toc .vector-toc-link:hover {
@@ -586,7 +590,6 @@
         filter: invert(1);
     }
     #vector-toc i {
-        text-shadow: none;
         color: var(--linkgreen);
     }
     #vector-toc i:hover {
@@ -736,9 +739,6 @@
     #uls-settings-block.uls-settings-block--vector-2022 > button.uls-add-languages-button {
         padding-left: 38px;
     }
-    #uls-settings-block.uls-settings-block--vector-2022 > button.uls-add-languages-button:hover {
-        text-shadow: var(--ts100);
-    }
     #uls-settings-block > button {
         filter: invert(1) brightness(130%) saturate(0);
     }
@@ -766,9 +766,11 @@
         color: var(--toc-active) !important;
         border-bottom: 1px solid !important;
     }
+    .vector-menu-tabs .mw-list-item.selected a::after {
+        background-color: var(--toc-active);
+    }
     #vector-page-tools-dropdown-label {
         color: var(--linkgreen);
-        text-shadow: var(--ts120);
         padding: 16px 0 0;
     }
     .vector-menu-tabs .mw-list-item.vector-tab-noicon a:hover {
@@ -776,6 +778,10 @@
     }
     .vector-body-before-content .mw-indicators {
         margin-top: 3px;
+    }
+    .vector-menu-tabs .mw-list-item.vector-tab-noicon a:focus::after,
+    .vector-menu-tabs .mw-list-item.vector-tab-noicon a:hover::after {
+        background-color: var(--linkgreen);
     }
     #contentSub {
         display: none;
@@ -1057,7 +1063,7 @@
     }
     table {
         background: var(--tablemain) !important;
-        border: none !important;
+        border: 1px solid var(--tableborder) !important;
         border-radius: var(--radius5)
     }
     .wikitable {
@@ -1222,7 +1228,6 @@
     }
     #footer-places > li a:hover {
         color: var(--white);
-        text-shadow: var(--ts150);
     }
     #footer-copyrightico,
     #footer-poweredbyico {
@@ -1274,7 +1279,6 @@
     .pure-form input[type="search"] {
         background: black;
         border: none;
-        text-shadow: none;
         box-shadow: none;
         -webkit-box-shadow: none;
     }
@@ -1403,7 +1407,6 @@
     }
     .other-project-title {
         color: var(--white);
-        text-shadow: var(--ts100);
     }
     .other-project-tagline {
         color: var(--textgrey);
@@ -1444,12 +1447,6 @@
     .mw-parser-output #mp-lower img {
         border-top-left-radius: var(--radius5);
         border-top-right-radius: var(--radius5);
-    }
-    .mw-parser-output #mp-left .mp-h2,
-    .mw-parser-output #mp-right .mp-h2,
-    .mw-parser-output #mp-middle .mp-h2,
-    .mw-parser-output #mp-lower .mp-h2 {
-        text-shadow: var(--ts100);
     }
     .mw-parser-output #mp-left .mp-h2:first-child,
     .mw-parser-output #mp-right .mp-h2:first-child,
