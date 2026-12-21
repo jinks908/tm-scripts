@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.2.7 */
+/* Version: 1.2.8 */
 
 /* Variables */
 .light,
@@ -73,6 +73,11 @@
     --heroui-box-shadow-medium:0px 0px 15px 0px #00000008,0px 2px 30px 0px #00000014,0px 0px 1px 0px #0000004d;
     --heroui-box-shadow-large:0px 0px 30px 0px #0000000a,0px 30px 60px 0px #0000001f,0px 0px 1px 0px #0000004d;
     --heroui-hover-opacity:.8;
+}
+
+/* Smooth animation for all hoverable elements */
+* {
+    transition: color 0.3s, background-color 0.3s, border-color 0.3s !important;
 }
 
 [style*="font-family:ui-serif,Georgia,Cambria,Times New Roman,Times,serif"],
