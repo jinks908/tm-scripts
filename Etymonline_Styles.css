@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.8 */
+/* Version: 1.1.9 */
 
 /* Variables */
 .light,
@@ -52,7 +52,7 @@
     --heroui-disabled-opacity:.5;
     --heroui-font-serif:"Cormorant Garamond", serif;
     --heroui-font-sans:"Poppins", sans-serif;
-    --heroui-font-size-tiny:1rem;
+    --heroui-font-size-tiny:0.95rem;
     --heroui-font-size-small:1rem;
     --heroui-font-size-medium:1.1rem;
     --heroui-font-size-large:1.25rem;
@@ -110,6 +110,10 @@ div.inline-flex[aria-label="search type"] {
     font-weight: 400 !important;
 }
 
+ul.list-none li span {
+    font-weight: 500 !important;
+}
+
 .text-xl {
     font-size: var(--heroui-font-size-large) !important;
 }
@@ -130,7 +134,8 @@ div.inline-flex[aria-label="search type"] {
 .prose {
     max-width: 88ch;
     font-family:var(--heroui-font-sans) !important;
-    font-size: var(--heroui-font-size-small) !important;
+    font-size: var(--heroui-font-size-tiny) !important;
+    font-weight: 300;
 }
 
 .prose-lg :where(blockquote):not(:where([class~="not-prose"], [class~="not-prose"] *)),
