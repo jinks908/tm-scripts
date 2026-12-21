@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.2.6 */
+/* Version: 1.2.7 */
 
 /* Variables */
 .light,
@@ -242,11 +242,7 @@ header.bg-primary {
 
 [class^="hover:text-"]:hover,
 [class*=" hover:text-"]:hover {
-    color: var(--heroui-text-hover) !important;
-}
-
-.group:hover [class*="group-hover:text-"] {
-    color: var(--heroui-primary) !important;
+    color: hsl(var(--heroui-text-hover)) !important;
 }
 
 main section p {
