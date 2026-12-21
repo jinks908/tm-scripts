@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.7 */
+/* Version: 1.1.8 */
 
 /* Variables */
 .light,
@@ -74,13 +74,17 @@
 
 [style*="font-family:ui-serif,Georgia,Cambria,Times New Roman,Times,serif"],
 [style*="font-family: ui-serif, Georgia, Cambria, Times New Roman,serif"] {
-    font-family:var(--heroui-font-serif) !important;
+    font-family:var(--heroui-font-sans) !important;
 }
 
 @media (min-width:1080px) and (max-width:1399px) {
     .laptop\:font-serif {
-        font-family:var(--heroui-font-serif) !important;
+        font-family:var(--heroui-font-sans) !important;
     }
+}
+
+.font-serif {
+    font-family:var(--heroui-font-sans) !important;
 }
 
 .font-sans,
@@ -90,6 +94,15 @@ div.inline-flex[aria-label="search type"],
 [style*="font-family: ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji"]
 {
     font-family: var(--heroui-font-sans) !important;
+}
+
+/* Word header on each panel */
+.hyphens-auto {
+    font-weight: 600 !important;
+}
+
+span[id^="etymonline"] {
+    font-weight: 600 !important;
 }
 
 nav#navbarCollapse,
@@ -116,8 +129,8 @@ div.inline-flex[aria-label="search type"] {
 
 .prose {
     max-width: 88ch;
-    font-family:var(--heroui-font-serif) !important;
-    font-size: var(--heroui-font-size-large) !important;
+    font-family:var(--heroui-font-sans) !important;
+    font-size: var(--heroui-font-size-small) !important;
 }
 
 .prose-lg :where(blockquote):not(:where([class~="not-prose"], [class~="not-prose"] *)),
