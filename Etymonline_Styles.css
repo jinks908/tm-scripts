@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.2.0 */
+/* Version: 1.2.1 */
 
 /* Variables */
 .light,
@@ -109,6 +109,10 @@ span[id^="etymonline"] {
 nav#navbarCollapse,
 div.inline-flex[aria-label="search type"] {
     font-weight: 400 !important;
+}
+
+.space-y-8 .w-full .lg\:w-\[300px\] {
+    box-shadow: var(--heroui-main-box-shadow) !important;
 }
 
 ul.list-none li span {
