@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.2.4 */
+/* Version: 1.2.5 */
 
 /* Variables */
 .light,
@@ -9,6 +9,7 @@
     color-scheme:light;
     --heroui-background:209 77% 8%;                                 /* #051626 */
     --heroui-foreground:0 0% 100%;                                  /* #ffffff */
+    --heroui-footer-background: 209 77% 6%;                         /* #04101b */
     --heroui-divider:214 41% 22%;                                   /* #21354f */
     --heroui-focus:46.95999999999998 48.94% 90.78%;                 /* #f3eedc */
     --heroui-overlay:209 62% 14%;                                   /* #0e243a */
@@ -124,7 +125,8 @@ ul.list-none li span {
 }
 
 .text-\[1rem\], .text-base {
-    font-size: var(--heroui-font-size-medium) !important;
+    font-size: var(--heroui-font-size-small) !important;
+    font-wight: 500 !important;
 }
 
 [style*="color:#8e001f"],
@@ -297,4 +299,13 @@ img.object-contain {
 }
 footer img.w-full {
     filter:invert(1) !important;
+}
+
+footer {
+    background-color:hsl(var(--heroui-footer-background)) !important;
+    border-top: 1px solid hsl(var(--heroui-divider)) !important;
+}
+
+footer p {
+    font-weight: 300 !important;
 }
