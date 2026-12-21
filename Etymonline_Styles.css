@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.2.3 */
+/* Version: 1.2.4 */
 
 /* Variables */
 .light,
@@ -215,7 +215,7 @@ header.bg-primary {
     background-color:hsl(var(--heroui-secondary)/.1)
 }
 .bg-secondary\/20 {
-    background-color:hsl(var(--heroui-secondary)/.2)
+    background-color:hsl(var(--heroui-secondary)/.2);
     box-shadow: var(--heroui-main-box-shadow) !important;
 }
 
