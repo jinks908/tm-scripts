@@ -27,4 +27,14 @@
         `);
     }
 
+    // Dev only: Ctrl+Alt+P pauses the page
+    window.addEventListener('keydown', (e) => {
+        if (e.ctrlKey && e.shiftKey && e.code === 'KeyP') {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('Pausing page execution...');
+            debugger;
+        }
+    }, true);
+
 })();

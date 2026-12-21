@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.2.5 */
+/* Version: 1.2.6 */
 
 /* Variables */
 .light,
@@ -21,6 +21,7 @@
     --heroui-content3-foreground:212 100% 65%;                      /* #4da0ff */
     --heroui-content4:240 4.88% 83.92%;                             /* #d4d4d8 */
     --heroui-content4-foreground:212 100% 65%;                      /* #4da0ff */
+    --heroui-text-hover:0 0% 0%;                                    /* #000000 */
     --heroui-default:172 75% 53%;                                   /* #2fe1c8 */
     --heroui-primary:172 75% 53%;                                   /* #2fe1c8 */
     --heroui-secondary:214 41% 22%;                                 /* #21354f */
@@ -237,6 +238,15 @@ header.bg-primary {
 }
 .bg-secondary\/80 {
     background-color:hsl(var(--heroui-secondary)/.8)
+}
+
+[class^="hover:text-"]:hover,
+[class*=" hover:text-"]:hover {
+    color: var(--heroui-text-hover) !important;
+}
+
+.group:hover [class*="group-hover:text-"] {
+    color: var(--heroui-primary) !important;
 }
 
 main section p {
