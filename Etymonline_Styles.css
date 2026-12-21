@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.1.9 */
+/* Version: 1.2.0 */
 
 /* Variables */
 .light,
@@ -66,6 +66,7 @@
     --heroui-border-width-small:1px;
     --heroui-border-width-medium:2px;
     --heroui-border-width-large:3px;
+    --heroui-main-box-shadow: 0px 0px 25px #040811c9;
     --heroui-box-shadow-small:0px 0px 5px 0px #00000005,0px 2px 10px 0px #0000000f,0px 0px 1px 0px #0000004d;
     --heroui-box-shadow-medium:0px 0px 15px 0px #00000008,0px 2px 30px 0px #00000014,0px 0px 1px 0px #0000004d;
     --heroui-box-shadow-large:0px 0px 30px 0px #0000000a,0px 30px 60px 0px #0000001f,0px 0px 1px 0px #0000004d;
@@ -128,7 +129,7 @@ ul.list-none li span {
 }
 
 .flex.flex-col.relative.overflow-hidden.h-auto.text-foreground.box-border.outline-none.data-\[focus-visible\=true\]\:z-10.data-\[focus-visible\=true\]\:outline-2.data-\[focus-visible\=true\]\:outline-focus.data-\[focus-visible\=true\]\:outline-offset-2.transition-transform-background.motion-reduce\:transition-none.border.border-secondary.hover\:shadow-sm.rounded-md.shadow-sm.transition-all.bg-secondary\/30.dark\:bg-overlay.hover\:bg-secondary\/10.dark\:text-white {
-    /* border: 1px solid var(--heroui-divider) !important; */
+    box-shadow:var(--heroui-main-box-shadow) !important;
 }
 
 .prose {
@@ -192,6 +193,7 @@ header.bg-primary {
 }
 .bg-primary\/20 {
     background-color:hsl(var(--heroui-primary)/.2)
+    box-shadow: var(--heroui-main-box-shadow) !important;
 }
 .bg-primary\/5 {
     background-color:hsl(var(--heroui-primary)/.05)
