@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Global Theme
 // @namespace    SkyColtNinja/userscripts
-// @version      1.1.4
+// @version      1.1.5
 // @updateURL    https://raw.githubusercontent.com/jinks908/tm-scripts/main/Global_Theme.user.js
 // @downloadURL  https://raw.githubusercontent.com/jinks908/tm-scripts/main/Global_Theme.user.js
 // @description  Global styles/colors for Firefox
