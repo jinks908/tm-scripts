@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.2.2 */
+/* Version: 1.2.3 */
 
 /* Variables */
 .light,
@@ -111,11 +111,8 @@ div.inline-flex[aria-label="search type"] {
     font-weight: 400 !important;
 }
 
-/* .space-y-8 .w-full .lg\:w-\[300px\] */
-@media (min-width: 1080px) {
-    .lg\:w-\[300px\] {
-        box-shadow: var(--heroui-main-box-shadow) !important;
-    }
+.space-y-8 .w-full .lg\:w-\[300px\] {
+    box-shadow: var(--heroui-main-box-shadow) !important;
 }
 
 ul.list-none li span {
@@ -200,7 +197,6 @@ header.bg-primary {
 }
 .bg-primary\/20 {
     background-color:hsl(var(--heroui-primary)/.2)
-    box-shadow: var(--heroui-main-box-shadow) !important;
 }
 .bg-primary\/5 {
     background-color:hsl(var(--heroui-primary)/.05)
@@ -220,6 +216,7 @@ header.bg-primary {
 }
 .bg-secondary\/20 {
     background-color:hsl(var(--heroui-secondary)/.2)
+    box-shadow: var(--heroui-main-box-shadow) !important;
 }
 
 /* Main word panels */
