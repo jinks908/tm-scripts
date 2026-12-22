@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia | SkyColtNinja
 @namespace      SkyColtNinja/userscripts
-@version        1.0.4
+@version        1.0.5
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
 @updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
@@ -28,6 +28,7 @@
     domain("bg.wikipedia.org"),
     domain("tr.wikipedia.org"),
     domain("ja.wikipedia.org") {
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
     :root {
         --backgroundmain: #0c1621;
         --headerlight: #112038;
@@ -66,7 +67,7 @@
         --ts100: 0 0 1px;
         --ts120: 0 0 1.2px;
         --ts150: 0 0 1.5px;
-        --trebuchet: Trebuchet MS, sans-serif;
+        --trebuchet: "Roboto Sans", sans-serif;
         --lineblue: #c0caf5;
         --radius5: 7px;
     }
@@ -74,6 +75,26 @@
         scrollbar-color:
             rgb(35, 40, 50) rgb(20, 20, 23) !important;
     }
+
+    [style*="font-family:Linux Libertine,Georgia,Times,Source Serif 4,serif"],
+    [style*="font-family: Linux Libertine, Georgia, Times, Source Serif 4, serif"] {
+        font-family: "Poppins", sans-serif !important;
+    }
+
+    .mw-editsection,
+    .mw-editsection-like {
+        font-family: "Poppins", sans-serif !important;
+    }
+    .mw-body h1,
+    .mw-body .mw-heading1,
+    .mw-body-content h1,
+    .mw-body-content .mw-heading1,
+    .mw-body-content h2,
+    .mw-body-content .mw-heading2 {
+        font-family: "Poppins", sans-serif !important;
+        font-weight: 600;
+    }
+
     .cdx-button:enabled:focus:not(:active):not(.cdx-button--is-active) {
         border: none;
         box-shadow: none;
@@ -119,7 +140,7 @@
         line-height: 23px;
     }
     p {
-        font-family: sans-serif;
+        font-family: var(--trebuchet);
     }
     a,
     .mw-parser-output a.extiw,
@@ -701,6 +722,16 @@
         background: none;
         border: none;
     }
+    .uls-rewrite {
+        background: var(--tablemain);
+        border: 1px solid var(--tableborder);
+    }
+    .uls-rewrite .uls-rewrite__header {
+        background: var(--tablehead);
+    }
+    a:hover, .mw-parser-output a.extiw:hover, .mw-parser-output a.external:hover {
+        color: var(--backgroundmain);
+    }
     .uls-menu {
         margin-top: 5px;
         border: none;
@@ -1160,6 +1191,10 @@
     table .sidebar-heading[style*="background"],
     table .sidebar-heading[style*="background-color"] {
         background: var(--tableheadmenu) !important;
+    }
+    table.sidebar td.sidebar-content div.sidebar-list div.sidebar-list-title {
+        color: var(--textwhite) !important;
+        background: var(--tablehead) !important;
     }
     ol.references li:target {
         background: var(--tableheadlight);
