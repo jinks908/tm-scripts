@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia | SkyColtNinja
 @namespace      SkyColtNinja/userscripts
-@version        1.0.2
+@version        1.0.3
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
 @updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
@@ -31,6 +31,7 @@
     :root {
         --backgroundmain: #0c1621;
         --headerlight: #112038;
+        --sticky-navbar: rgba(17, 32, 56, 0.85);
         --tablemain: #112038;
         --tablemainlight: #3b4261;
         --tablemainlight2: #5d82be;
@@ -59,6 +60,7 @@
         --toc-active: #4685ff;
         --linkvisited: #7676ff;
         --placeholder: #7aa2f7;
+        --background-color-interactive: #23395a;
         --background-color-interactive-subtle--hover: #5aa8ff;
         --tablemainrgb: rgba(17, 32, 56, 0.8);
         --ts100: 0 0 1px;
@@ -167,6 +169,27 @@
     .vector-header-container .mw-header, .vector-header-container .vector-sticky-header {
         color: var(--white) !important;
         background-color: var(--tablemain) !important;
+    }
+    #vector-sticky-header.vector-sticky-header {
+        color: var(--white) !important;
+        background-color: transparent !important;
+    }
+    #vector-sticky-header.vector-sticky-header::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background-color: var(--sticky-navbar);
+        backdrop-filter: blur(10px) !important;
+        pointer-events: none;
+    }
+    #vector-sticky-header-toc .vector-dropdown-content, .vector-sticky-header-end {
+        background-color: var(--sticky-navbar) !important;
+        backdrop-filter: blur(10px) !important;
+    }
+    #vector-sticky-header-toc-unpinned-container .vector-unpinned-container {
+        color: var(--white) !important;
+        background-color: transparent !important;
     }
     .vector-header-start {
         padding-left: 15px;
@@ -392,8 +415,7 @@
         height:auto
     }
     #vector-user-links-dropdown .vector-dropdown-content {
-        background: var(--tablemainrgb);
-        backdrop-filter: blur(10px);
+        background: var(--tablemain);
     }
     .vector-user-links .vector-dropdown .vector-dropdown-content {
         background: var(--tablemain);
@@ -415,8 +437,8 @@
     }
     .vector-dropdown .vector-dropdown-content {
         box-sizing: border-box;
-        background: var(--tablemainrgb);
-        backdrop-filter: blur(10px);
+        background: var(--sticky-navbar);
+        backdrop-filter: blur(10px) !important;
         border: solid 1px var(--tableborder);
         border-radius: var(--radius5);
         padding: 15px 23px 13px;
