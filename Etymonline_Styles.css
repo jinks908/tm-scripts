@@ -1,5 +1,5 @@
 /* Custom Etymonline Styles */
-/* Version: 1.3.2 */
+/* Version: 1.3.3 */
 
 /* Variables */
 .light,
@@ -35,7 +35,8 @@
     --heroui-slate-gray:212 100% 65%;                               /* #4da0ff */
     --heroui-davis-gray:212 100% 65%;                               /* #4da0ff */
     --heroui-white:0 0% 100%;                                       /* #ffffff */
-    --heroui-lavender:238 88% 76%;                                  /* #8e92f8 */
+    --heroui-sky:214 97% 74%;                                       /* #7bb4fd */
+    --heroui-lavender:244 100% 74%;                                 /* #8278ff */
     --heroui-black:240 37% 50%;                                     /* #5151af */
     --heroui-link:172 75% 53%;                                      /* #2fe1c8 */
     --heroui-muted:0 0% 94.51%;                                     /* #f1f1f1 */
@@ -117,6 +118,17 @@ span[id^="etymonline"] {
 nav#navbarCollapse,
 div.inline-flex[aria-label="search type"] {
     font-weight: 400 !important;
+}
+
+/* Top navbar menu items */
+#navbarCollapse ul li a {
+    color: hsl(var(--heroui-sky)) !important;
+}
+#navbarCollapse ul li a:hover {
+    color: hsl(var(--heroui-primary)) !important;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 1px;
 }
 
 .space-y-8 .w-full .lg\:w-\[300px\] {
@@ -279,6 +291,13 @@ footer {
 }
 footer h2 {
     color: hsl(var(--heroui-lavender)) !important;
+}
+/* Left social media icons */
+footer div.flex.items-center a svg {
+    color: hsl(var(--heroui-content3-foreground)) !important;
+}
+footer div.flex.items-center a:hover svg {
+    color: hsl(var(--heroui-primary)) !important;
 }
 footer [class^="hover:text-"]:hover,
 footer [class*=" hover:text-"]:hover {
