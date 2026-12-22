@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Elsewhere Geography Quiz
 // @namespace    SkyColtNinja/userscripts
-// @version      1.1.2
+// @version      1.1.3
 // @updateURL    https://raw.githubusercontent.com/jinks908/tm-scripts/main/Elsewhere_Geography_Quiz.user.js
 // @downloadURL  https://raw.githubusercontent.com/jinks908/tm-scripts/main/Elsewhere_Geography_Quiz.user.js
 // @description  Custom keybindings for the Elsewhere Geography Quiz
@@ -109,7 +109,7 @@
         const map = getMap();
         if (!map) return;
         // Set custom zoom level since the default behavior is too zoomed in
-        map.setZoom(3);
+        map.setZoom(2.5);
     };
 
     document.addEventListener('keydown', e => {
