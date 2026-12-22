@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia | SkyColtNinja
 @namespace      SkyColtNinja/userscripts
-@version        1.0.3
+@version        1.0.4
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
 @updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
@@ -184,7 +184,6 @@
         pointer-events: none;
     }
     #vector-sticky-header-toc .vector-dropdown-content, .vector-sticky-header-end {
-        background-color: var(--sticky-navbar) !important;
         backdrop-filter: blur(10px) !important;
     }
     #vector-sticky-header-toc-unpinned-container .vector-unpinned-container {
