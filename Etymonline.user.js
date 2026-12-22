@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         Etymonline Dark Mode
 // @namespace    SkyColtNinja/userscripts
-// @version      1.3.0
+// @version      1.3.1
 // @updateURL    https://raw.githubusercontent.com/jinks908/tm-scripts/main/Etymonline.user.js
 // @downloadURL  https://raw.githubusercontent.com/jinks908/tm-scripts/main/Etymonline.user.js
-// @resource     customCSS https://raw.githubusercontent.com/jinks908/tm-scripts/main/Etymonline_Styles.css?v=1.3.0
+// @resource     customCSS https://raw.githubusercontent.com/jinks908/tm-scripts/main/Etymonline_Styles.css?v=1.3.1
 // @description  A minimal dark theme for Etymonline
 // @author       SkyColtNinja
 // @match        https://*.etymonline.com/*
