@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia | SkyColtNinja
 @namespace      SkyColtNinja/userscripts
-@version        1.0.5
+@version        1.0.6
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
 @updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
@@ -33,6 +33,7 @@
         --backgroundmain: #0c1621;
         --headerlight: #112038;
         --sticky-navbar: rgba(17, 32, 56, 0.85);
+        --dialog-menu: rgba(17, 32, 56, 0.75);
         --tablemain: #112038;
         --tablemainlight: #3b4261;
         --tablemainlight2: #5d82be;
@@ -44,6 +45,7 @@
         --borderblue: #586e98;
         --tableborder: #23395a;
         --white: white;
+        --black: black;
         --textwhite: #c0caf5;
         --textgrey: #7c8dd0;
         --editgrey: #7c8dd0;
@@ -417,7 +419,10 @@
         justify-content: center;
         border-radius: var(--radius5);
     }
-    #p-vector-user-menu-overflow .vector-menu-content-list li:hover span {
+    .vector-user-links .vector-user-links-main ul li .cdx-button:hover {
+        background: var(--linkblue) !important;
+        color: var(--black) !important;
+        filter: invert(0) !important;
     }
     #pt-createaccount-2 span,
     #pt-login-2 span {
@@ -457,7 +462,7 @@
     }
     .vector-dropdown .vector-dropdown-content {
         box-sizing: border-box;
-        background: var(--sticky-navbar);
+        background: var(--dialog-menu);
         backdrop-filter: blur(10px) !important;
         border: solid 1px var(--tableborder);
         border-radius: var(--radius5);
@@ -683,21 +688,21 @@
         margin-top: 6px;
     }
     .vector-icon.mw-ui-icon-wikimedia-language-progressive {
-        filter: saturate(0) brightness(210%);
+        /* filter: saturate(0) brightness(210%); */
     }
     div.vector-menu-content ul.vector-menu-content-list li span.vector-icon {
         background-color: var(--textwhite) !important;
     }
-    .cdx-button:enabled .cdx-button__icon, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon {
+    .vector-stick-header-icons a .cdx-button:enabled .cdx-button__icon, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon {
         background-color: var(--textwhite) !important;
     }
-    .cdx-button:enabled .cdx-button__icon:hover, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon:hover {
-        background-color: var(--linkgreenhover) !important;
+    .vector-stick-header-icons a:hover .cdx-button:enabled .cdx-button__icon .cdx-button.cdx-button--fake-button--enabled span  {
+        background-color: var(--black) !important;
+        color: var(--linkblue) !important;
     }
     .cdx-button:enabled.cdx-button--weight-quiet:hover, .cdx-button.cdx-button--fake-button--enabled.cdx-button--weight-quiet:hover {
-        filter: invert(1) !important;
         color: var(--black) !important;
-        background-color: var(--tablemainlight) !important;
+        background-color: var(--linkblue) !important;
     }
     .cdx-button.cdx-button--fake-button--enabled.cdx-button--weight-quiet.cdx-button--action-progressive {
         color: var(--textwhite);
@@ -729,7 +734,10 @@
     .uls-rewrite .uls-rewrite__header {
         background: var(--tablehead);
     }
-    a:hover, .mw-parser-output a.extiw:hover, .mw-parser-output a.external:hover {
+    #p-lang-btn #p-lang-btn-label:hover,
+    .uls-rewrite a:hover,
+    .uls-rewrite .mw-parser-output a.extiw:hover,
+    .uls-rewrite .mw-parser-output a.external:hover {
         color: var(--backgroundmain);
     }
     .uls-menu {
