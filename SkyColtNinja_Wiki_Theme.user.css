@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia | SkyColtNinja
 @namespace      SkyColtNinja/userscripts
-@version        1.0.6
+@version        1.0.7
 @description    A dark theme for Wikipedia
 @author         SkyColtNinja
 @updateURL      https://raw.githubusercontent.com/jinks908/tm-scripts/refs/heads/main/SkyColtNinja_Wiki_Theme.user.css
@@ -197,6 +197,7 @@
         color: var(--white) !important;
         background-color: transparent !important;
     }
+    /* Pseudo-element for transparency blur */
     #vector-sticky-header.vector-sticky-header::before {
         content: "";
         position: absolute;
@@ -220,7 +221,7 @@
         scale: 1.0;
     }
     #vector-main-menu-dropdown {
-        filter: invert(1);
+        /* filter: invert(1); */
     }
     .mw-logo-container {
         filter: invert(1);
@@ -496,8 +497,9 @@
         font-weight: bold;
     }
     #vector-main-menu-dropdown > .vector-dropdown-content {
-        filter: invert(1);
-        background: var(--tablemain);
+        /* filter: invert(1); */
+        backdrop-filter: blur(10px) !important;
+        background: var(--dialog-menu);
         margin-top: 44px;
         max-width: unset;
         width: 248px;
@@ -692,6 +694,13 @@
     }
     div.vector-menu-content ul.vector-menu-content-list li span.vector-icon {
         background-color: var(--textwhite) !important;
+    }
+    .vector-sticky-header-icon-start.vector-button-flush-left .cdx-button .cdx-button--weight-quiet .cdx-button--icon-only .vector-sticky-header-search-toggle {
+        background-color: var(--textwhite) !important;
+    }
+    .vector-sticky-header-icon-start:hover.vector-button-flush-left .cdx-button .cdx-button--weight-quiet .cdx-button--icon-only .vector-sticky-header-search-toggle {
+        background-color: var(--black) !important;
+        color: var(--linkblue) !important;
     }
     .vector-stick-header-icons a .cdx-button:enabled .cdx-button__icon, .cdx-button.cdx-button--fake-button--enabled .cdx-button__icon {
         background-color: var(--textwhite) !important;
